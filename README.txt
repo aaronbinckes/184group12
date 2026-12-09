@@ -11,7 +11,7 @@ one_Day_boosting.joblib - Saved gradient boosting model trained with one baselin
 current_voice_boosting.joblib - Saved gradient boosting model trained on current voice features only.
 demo_recordings.csv - Nine held-out recordings with the features used by the demo.
 results_summary.csv - Patient-averaged MAE for all model and input combinations, produced by src/rr.ipynb.
-src/rr.ipynb - Full feature engineering, model training, five-fold evaluation, extra checks quoted in the final report (confidence intervals, RMSE, results without patient 36, per-fold and follow-up-period breakdowns), and figures.
+src/rr.ipynb - Full feature engineering, model training, five-fold evaluation, extra checks quoted in the final report (confidence intervals, RMSE, results without patient 36, per-fold and follow-up-period breakdowns, three fixes for ridge), and figures.
 src/voice_history_model_comparison.png - Figure comparing the six model and input configurations.
 src/parkinsons_updrs.data - UCI Parkinson's Telemonitoring dataset.
 src/parkinsons_updrs.names - Dataset description and variable definitions.
