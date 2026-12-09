@@ -5,7 +5,8 @@ The demo compares two saved gradient boosting models on nine held-out recordings
 The full five-fold evaluation across all 42 patients is in src/rr.ipynb.
 
 project.ipynb - Runnable demo: loads the saved models and sample recordings, shows good and poor predictions, and the full evaluation results.
-project.html - Executed HTML copy of project.ipynb with all outputs.
+project.html - Executed HTML copy of project.ipynb with all outputs. 
+project.pdf - Github doesn't execute the html file so I am including this just in case
 one_Day_boosting.joblib - Saved gradient boosting model trained with one baseline day.
 current_voice_boosting.joblib - Saved gradient boosting model trained on current voice features only.
 demo_recordings.csv - Nine held-out recordings with the features used by the demo.
